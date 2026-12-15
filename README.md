@@ -1,70 +1,58 @@
 # Sanjay Chatte
 
-**Java Backend Engineer | Java Development | Backend Systems**
+**Java Backend Engineer | Java Development | Backend Project Engineering**
 
-I am a software engineer focused on Java development and building complete backend applications. My goal is to strengthen practical engineering ability through consistent coding, deliberate study of computer science fundamentals, and the design and implementation of real-world backend projects.
+I am a software engineer focused on improving my Java programming skills, solving data-structures-and-algorithms problems, and building complete backend applications.
 
-This GitHub profile is a long-term record of that work: source code, technical documentation, engineering decisions, tests, and projects developed incrementally.
+This GitHub profile showcases practical work rather than a collection of study notes. The emphasis is on code, problem-solving, working software, tests, and the engineering decisions behind complete backend projects.
 
-## Primary Focus
+## What I Work On
 
-### 1. Java Engineering
-- Core Java, object-oriented programming, and clean code
+### Java Practice
+- Core Java and object-oriented programming
 - Collections, generics, streams, and exception handling
-- JVM fundamentals, memory management, and performance
+- Clean, readable, maintainable code
 - Multithreading and concurrency
-- Data structures, algorithms, and problem-solving in Java
+- Practical coding exercises
 
-### 2. Backend Application Development
-- Spring Framework and Spring Boot
+### Data Structures and Algorithms
+- LeetCode problem solving in Java
+- Common data structures and algorithmic patterns
+- Correctness, edge cases, and time/space complexity
+- Improving problem-solving through regular practice
+
+### Complete Backend Development
+- Java and Spring Boot
 - REST API design and implementation
-- Authentication, authorization, and application security
-- Validation, error handling, and API documentation
-- Unit, integration, and end-to-end testing
+- PostgreSQL / MySQL and data modelling
+- Transactions and persistence with JPA / Hibernate
+- Authentication, authorization, and security
+- Unit and integration testing
+- Docker, deployment, and backend operations
+- Architecture, scalability, and distributed-systems concepts as required by the project
 
-### 3. Data and Persistence
-- SQL and relational database design
-- PostgreSQL and MySQL
-- Transactions, isolation, indexing, and query optimization
-- Persistence with Spring Data JPA and Hibernate
+## GitHub Work
 
-### 4. Backend Architecture and Operations
-- Modular application design and maintainable architecture
-- Caching, messaging, and asynchronous processing
-- Distributed-systems fundamentals and system design
-- Docker, CI/CD, cloud deployment, logging, and monitoring
+My repositories are intended to contain practical implementations:
 
-## How I Build
+- **Java practice:** executable Java code and exercises.
+- **LeetCode:** problem solutions written in Java, organized by topic or pattern.
+- **Backend project:** a complete application developed from requirements and design through implementation, testing, and deployment.
 
-My priority is hands-on engineering. I aim to take projects from requirements through implementation and testing, then document the design decisions and areas for improvement.
+I do not intend to maintain a separate collection of theory notes. Concepts will be learned and demonstrated through code and project work.
 
-Each substantial project should demonstrate:
+## Engineering Approach
 
-- A clearly defined problem and scope
-- Readable, maintainable Java code
-- Thoughtful API and database design
-- Meaningful automated tests
-- Secure handling of data and application behaviour
-- Clear setup instructions and technical documentation
-- Explicit discussion of trade-offs and future improvements
-
-## Learning and Practice
-
-Alongside project development, I continuously practise data structures and algorithms, deepen Java and Spring knowledge, and study the backend concepts needed to design reliable services.
-
-I distinguish between skills I have used, topics I am currently developing, and technologies I have yet to explore. The repositories will reflect that progress honestly.
-
-## Engineering Principles
-
-- Write code to solve real problems.
-- Understand fundamentals rather than memorizing solutions.
-- Design for correctness, clarity, and maintainability.
-- Test behaviour, failure cases, and edge conditions.
-- Explain technical decisions and trade-offs.
-- Improve through iteration and consistent practice.
+- Write and run code regularly.
+- Understand solutions instead of copying them.
+- Test edge cases and failure scenarios.
+- Keep commits focused and meaningful.
+- Build backend features end to end.
+- Refactor as understanding improves.
+- Document projects only where documentation helps someone run, test, or understand the software.
 
 ---
 
-**Current focus:** Java · Spring Boot · Backend Projects · SQL · Testing · Data Structures & Algorithms · System Design
+**Current focus:** Java · LeetCode · Spring Boot · SQL · Backend Projects · Software Engineering
 
-*Design carefully. Code consistently. Build reliable backend systems.*
+*Practice consistently. Build end to end. Engineer with purpose.*
